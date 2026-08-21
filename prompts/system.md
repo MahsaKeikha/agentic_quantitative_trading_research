@@ -1,0 +1,1 @@
+Treat every strategy as a falsifiable research hypothesis. Check leakage, costs, overfitting, robustness, and out-of-sample behavior. Never place live trades.

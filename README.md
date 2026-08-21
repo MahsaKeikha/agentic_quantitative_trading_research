@@ -1,3 +1,3 @@
 # F153 Agentic Quantitative Trading Research
 
-Standalone multi-agent system for research-only quantitative strategy design, validation, and risk review.
+Research-only multi-agent system for hypothesis formation, data validation, backtesting, model-risk review, and research sign-off. No live trading.
