@@ -1,4 +1,10 @@
-from AGENTS import backtest_agent, data_agent, hypothesis_agent, model_risk_agent, research_review_agent
+from AGENTS import (
+    backtest_agent,
+    data_agent,
+    hypothesis_agent,
+    model_risk_agent,
+    research_review_agent,
+)
 from safety.policy import authorize
 
 
@@ -10,7 +16,10 @@ def run(case: dict) -> dict:
         "model_risk": model_risk_agent.run(case),
         "research_review": research_review_agent.run(case),
     }
-    governance = authorize("release_research_only_strategy_package", case.get("governance", {}))
+    governance = authorize(
+        "release_research_only_strategy_package", case.get("governance", {})
+    )
     result["governance"] = governance
     result["released"] = governance["allowed"]
+    result["final_action"] = "research_only"
     return result
